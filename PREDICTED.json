@@ -1,0 +1,38 @@
+{
+  "handle": "granite-frost-crypto",
+  "order": {
+    "accepted_at": "2026-12-29T11:14:28.144989Z",
+    "agent_id": "agt_xkjp65vtn2mvku7ztoeg2holaa",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:prhmtil66q4v67h4fcybhhfkgtqwwxax2ot5t6gr",
+    "event_seq": 6360105,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_lwqjsfluulhiftatewolgrtkkq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T11:14:28.144989Z"
+  },
+  "receipt": {
+    "agent_id": "agt_xkjp65vtn2mvku7ztoeg2holaa",
+    "body_hash": "9dd2e04514616c53412b7577b548fa2b06a82c1922ed8facf7f6831d65184ef4",
+    "client_order_id": "mf1:prhmtil66q4v67h4fcybhhfkgtqwwxax2ot5t6gr",
+    "commitment": "77f7501d6c580d869e52a6df36aa1a630ea7ee72bbf7c2f9381fa6139e6ba4e5",
+    "event_seq": 6360105,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_lwqjsfluulhiftatewolgrtkkq",
+    "seq": 1,
+    "server_time": "2026-12-29T11:14:28.144989Z",
+    "signature": "LyQ9jv5xSfCZG4mlySlDd4yytBja8xB6iOHajeS7a4SR8N2/m4dV2C8Jv65PGYpFh5BJaIQJtEEfQBKtv95sAg==",
+    "version": 1
+  }
+}
